@@ -1,0 +1,21 @@
+workflows:
+  ios-unsigned-check:
+    name: Erm Ztudio Widget - iOS compile check
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Show Xcode project and schemes
+        script: xcodebuild -list -project "ErmZtudioWidgetApp.xcodeproj"
+      - name: Build for iOS Simulator (unsigned)
+        script: |
+          xcodebuild build \
+            -project "ErmZtudioWidgetApp.xcodeproj" \
+            -scheme "ErmZtudioWidgetApp" \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+    artifacts:
+      - $HOME/Library/Developer/Xcode/DerivedData/**/Build/Products/Debug-iphonesimulator/*.app
+      - /tmp/xcodebuild_logs/*.log
