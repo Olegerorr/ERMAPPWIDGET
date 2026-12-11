@@ -40,7 +40,7 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D10000000000000000000001 /* ErmZtudioWidgetApp */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000001; buildPhases = (F10000000000000000000001, F10000000000000000000002, F10000000000000000000003, F10000000000000000000006, ); buildRules = (); dependencies = (G10000000000000000000001, ); name = ErmZtudioWidgetApp; productName = ErmZtudioWidgetApp; productReference = B10000000000000000000009; productType = "com.apple.product-type.application"; };
+		D10000000000000000000001 /* ErmZtudioWidgetApp */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000001; buildPhases = (F10000000000000000000001, F10000000000000000000002, F10000000000000000000003, F10000000000000000000006, ); buildRules = (); dependencies = (G10000000000000000000002, ); name = ErmZtudioWidgetApp; productName = ErmZtudioWidgetApp; productReference = B10000000000000000000009; productType = "com.apple.product-type.application"; };
 		D10000000000000000000002 /* ErmZtudioWidgetExtension */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000002; buildPhases = (F10000000000000000000004, F10000000000000000000005, ); buildRules = (); dependencies = (); name = ErmZtudioWidgetExtension; productName = ErmZtudioWidgetExtension; productReference = B10000000000000000000010; productType = "com.apple.product-type.app-extension"; };
 /* End PBXNativeTarget section */
 
@@ -53,11 +53,11 @@
 /* End PBXBuildPhase section */
 
 /* Begin PBXContainerItemProxy section */
-		G10000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = C10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = D10000000000000000000002; remoteInfo = ErmZtudioWidgetExtension; };
+		G10000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = C10000000000000000000010 /* Project object */; proxyType = 1; remoteGlobalIDString = D10000000000000000000002; remoteInfo = ErmZtudioWidgetExtension; };
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXTargetDependency section */
-		G10000000000000000000001 /* ErmZtudioWidgetExtension in Embed App Extensions */ = {isa = PBXTargetDependency; target = D10000000000000000000002 /* ErmZtudioWidgetExtension */; name = ErmZtudioWidgetExtension; targetProxy = G10000000000000000000001; };
+		G10000000000000000000002 /* ErmZtudioWidgetExtension in Embed App Extensions */ = {isa = PBXTargetDependency; target = D10000000000000000000002 /* ErmZtudioWidgetExtension */; name = ErmZtudioWidgetExtension; targetProxy = G10000000000000000000001; };
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXProject section */
@@ -87,8 +87,6 @@
 		A10000000000000000000009 /* Embed App Extension in App */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXCopyFilesBuildPhase section */
 
-/* Begin PBXProject section */
-/* note: extension embedding build phase is attached below via target build phases */
-	}
+	};
 	rootObject = C10000000000000000000010;
 }
