@@ -1,0 +1,94 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* ErmZtudioWidgetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* ErmZtudioWidgetApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* WidgetPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* WidgetPreview.swift */; };
+		A10000000000000000000004 /* WidgetConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* WidgetConfig.swift */; };
+		A10000000000000000000005 /* WidgetConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* WidgetConfigStore.swift */; };
+		A10000000000000000000006 /* WeatherClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* WeatherClient.swift */; };
+		A10000000000000000000007 /* WidgetRendering.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* WidgetRendering.swift */; };
+		A10000000000000000000008 /* ErmZtudioWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* ErmZtudioWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* ErmZtudioWidgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErmZtudioWidgetApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* WidgetPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetPreview.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* WidgetConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetConfig.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* WidgetConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetConfigStore.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* WeatherClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherClient.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* WidgetRendering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRendering.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* ErmZtudioWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErmZtudioWidget.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* ErmZtudioWidgetApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ErmZtudioWidgetApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000010 /* ErmZtudioWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = ErmZtudioWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000011 /* Products */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Products; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		C10000000000000000000001 = {isa = PBXGroup; children = (C10000000000000000000002 /* App */, C10000000000000000000003 /* Shared */, C10000000000000000000004 /* WidgetExtension */, C10000000000000000000005 /* Frameworks */, C10000000000000000000006 /* Products */, ); sourceTree = "<group>"; };
+		C10000000000000000000002 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (B10000000000000000000001, B10000000000000000000002, B10000000000000000000003, ); };
+		C10000000000000000000003 /* Shared */ = {isa = PBXGroup; path = Shared; sourceTree = "<group>"; children = (B10000000000000000000004, B10000000000000000000005, B10000000000000000000006, B10000000000000000000007, ); };
+		C10000000000000000000004 /* WidgetExtension */ = {isa = PBXGroup; path = WidgetExtension; sourceTree = "<group>"; children = (B10000000000000000000008, ); };
+		C10000000000000000000005 /* Frameworks */ = {isa = PBXGroup; children = (); sourceTree = "<group>"; };
+		C10000000000000000000006 /* Products */ = {isa = PBXGroup; children = (B10000000000000000000009, B10000000000000000000010, ); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000000000000000000001 /* ErmZtudioWidgetApp */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000001; buildPhases = (F10000000000000000000001, F10000000000000000000002, F10000000000000000000003, F10000000000000000000006, ); buildRules = (); dependencies = (G10000000000000000000001, ); name = ErmZtudioWidgetApp; productName = ErmZtudioWidgetApp; productReference = B10000000000000000000009; productType = "com.apple.product-type.application"; };
+		D10000000000000000000002 /* ErmZtudioWidgetExtension */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000002; buildPhases = (F10000000000000000000004, F10000000000000000000005, ); buildRules = (); dependencies = (); name = ErmZtudioWidgetExtension; productName = ErmZtudioWidgetExtension; productReference = B10000000000000000000010; productType = "com.apple.product-type.app-extension"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXBuildPhase section */
+		F10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000007, ); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000004 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000007, A10000000000000000000008, ); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000005 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		G10000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = C10000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = D10000000000000000000002; remoteInfo = ErmZtudioWidgetExtension; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		G10000000000000000000001 /* ErmZtudioWidgetExtension in Embed App Extensions */ = {isa = PBXTargetDependency; target = D10000000000000000000002 /* ErmZtudioWidgetExtension */; name = ErmZtudioWidgetExtension; targetProxy = G10000000000000000000001; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXProject section */
+		C10000000000000000000010 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {D10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; D10000000000000000000002 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = E10000000000000000000003; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = C10000000000000000000001; productRefGroup = B10000000000000000000006; projectDirPath = ""; projectRoot = ""; targets = (D10000000000000000000001, D10000000000000000000002, ); };
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		H10000000000000000000001 /* App Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_ENTITLEMENTS = App/App.entitlements; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Erm Ztudio"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a photo to use as a widget background."; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.ermztudio.widgetapp; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_ENTITLEMENTS = App/App.entitlements; }; name = Debug; };
+		H10000000000000000000002 /* App Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_ENTITLEMENTS = App/App.entitlements; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Erm Ztudio"; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a photo to use as a widget background."; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.ermztudio.widgetapp; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_ENTITLEMENTS = App/App.entitlements; }; name = Release; };
+		H10000000000000000000003 /* Widget Debug */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Erm Ztudio Widget"; INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.ermztudio.widgetapp.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		H10000000000000000000004 /* Widget Release */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Erm Ztudio Widget"; INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.ermztudio.widgetapp.widget; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		H10000000000000000000005 /* Project Debug */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		H10000000000000000000006 /* Project Release */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000000000000000000001 /* Build configuration list for app target */ = {isa = XCConfigurationList; buildConfigurations = (H10000000000000000000001, H10000000000000000000002, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000002 /* Build configuration list for widget target */ = {isa = XCConfigurationList; buildConfigurations = (H10000000000000000000003, H10000000000000000000004, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000003 /* Project configuration list */ = {isa = XCConfigurationList; buildConfigurations = (H10000000000000000000005, H10000000000000000000006, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+/* Begin PBXTargetAttributes section */
+/* End PBXTargetAttributes section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F10000000000000000000006 /* Embed App Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (A10000000000000000000009, ); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000009 /* Embed App Extension in App */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXProject section */
+/* note: extension embedding build phase is attached below via target build phases */
+	}
+	rootObject = C10000000000000000000010;
+}
